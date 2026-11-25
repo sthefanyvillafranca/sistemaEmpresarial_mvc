@@ -163,7 +163,6 @@ public class Nomina {
 
 }
 
-// OJO : TENER CONNTROL DE EXCEPCIONN.
 
 /**
  *
