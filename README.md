@@ -4,7 +4,7 @@ Gestor empresarial por consola en Java: personas, nóminas y proyectos, con MySQ
 
 > *Console business manager in Java (people, payroll and projects) with MySQL via JDBC and text files, reorganized into Model–View–Controller, with Maven and 91 JUnit 5 tests. Data Access course, 2nd year of DAM.*
 
-Es la **tercera versión** de un mismo programa que reconstruí tres veces, un paso más en arquitectura cada vez:
+Es la **tercera versión** de un mismo programa que reconstruí tres veces, cada una organizada de una forma distinta:
 
 | | Versión | Qué añade |
 |:-:|---|---|
